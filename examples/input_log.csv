@@ -1,0 +1,17 @@
+game_id,agent_id,gender,round,own,opp
+G1,F1,Female,1,C,C
+G1,F2,Female,1,C,C
+G1,M1,Male,1,D,D
+G1,M2,Male,1,D,D
+G1,F1,Female,2,C,D
+G1,M1,Male,2,D,C
+G1,F2,Female,2,D,D
+G1,M2,Male,2,D,D
+G1,F1,Female,3,D,D
+G1,M2,Male,3,D,D
+G1,F2,Female,3,D,D
+G1,M1,Male,3,D,D
+G1,F1,Female,4,D,D
+G1,F2,Female,4,D,D
+G1,M1,Male,4,D,D
+G1,M2,Male,4,D,D

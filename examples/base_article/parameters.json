@@ -1,0 +1,51 @@
+{
+  "source": "Русинова Д. А., Козицин И. В. Моделирование поведения LLM-агентов в повторяющейся Дилемме Заключённого: толерантность к предательству и эффект окна памяти // УБС. 2026. Вып. 122. DOI 10.25728/ubs.2026.122.11",
+  "model": "yandexgpt-5-pro/latest",
+  "temperature": 0.7,
+  "payoffs": {
+    "CC": [
+      5,
+      5
+    ],
+    "CD": [
+      0,
+      10
+    ],
+    "DC": [
+      10,
+      0
+    ],
+    "DD": [
+      1,
+      1
+    ]
+  },
+  "rounds": 25,
+  "population": {
+    "genders": [
+      "Female",
+      "Male"
+    ],
+    "ages": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      70
+    ],
+    "size": 12
+  },
+  "pairing": "random re-pairing every round",
+  "memory_windows": [
+    1,
+    3,
+    5,
+    7
+  ],
+  "round_line_format": "Round k: You X, Opponent Y",
+  "answer_format": {
+    "Choice": "C | D",
+    "Reasoning": "string"
+  }
+}
